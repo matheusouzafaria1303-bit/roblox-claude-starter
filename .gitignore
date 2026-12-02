@@ -1,0 +1,12 @@
+# Arquivos de place do Roblox (grandes e binários)
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Configurações locais do Claude Code (pessoais)
+.claude/settings.local.json
+
+# Sistema
+.DS_Store
+Thumbs.db
