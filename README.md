@@ -73,7 +73,7 @@ Os caminhos acima vêm da documentação do Roblox; se o seu Studio estiver inst
 ### 3. Clonar este repositório e abrir o Claude
 
 ```powershell
-git clone https://github.com/<seu-usuario>/roblox-claude-starter.git
+git clone https://github.com/matheusouzafaria1303-bit/roblox-claude-starter.git
 ```
 
 ```powershell
